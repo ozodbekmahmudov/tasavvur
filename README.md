@@ -11,3 +11,5 @@ haqiqiy joy + haqiqiy fakt; kodda chizilgan jonli dunyo (Remotion, GPU shart ema
 
 Tez boshlash: `bash tools/setup.sh ~/videos/my-reel && cd ~/videos/my-reel && python3 tools/timing.py voice.mp3 script.txt`
 keyin `npm run render && npm run finish`.
+
+Litsenziya: MIT (`LICENSE` fayli). Bemalol ishlating, o'zgartiring va tarqating.
