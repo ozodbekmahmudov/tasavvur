@@ -1,0 +1,524 @@
+{
+ "words": [
+  {
+   "w": "Agar",
+   "s": 0.142,
+   "e": 0.456,
+   "line": 0
+  },
+  {
+   "w": "Orol",
+   "s": 0.456,
+   "e": 0.77,
+   "line": 0
+  },
+  {
+   "w": "dengizi",
+   "s": 0.77,
+   "e": 1.273,
+   "line": 0
+  },
+  {
+   "w": "bir",
+   "s": 1.273,
+   "e": 1.524,
+   "line": 0
+  },
+  {
+   "w": "kechada",
+   "s": 1.65,
+   "e": 2.13,
+   "line": 0
+  },
+  {
+   "w": "qaytib",
+   "s": 2.13,
+   "e": 2.549,
+   "line": 0
+  },
+  {
+   "w": "kelsa...",
+   "s": 2.67,
+   "e": 3.164,
+   "line": 0
+  },
+  {
+   "w": "Mo'ynoqda",
+   "s": 3.477,
+   "e": 3.996,
+   "line": 1
+  },
+  {
+   "w": "qumda",
+   "s": 3.996,
+   "e": 4.307,
+   "line": 1
+  },
+  {
+   "w": "zanglab",
+   "s": 4.307,
+   "e": 4.722,
+   "line": 1
+  },
+  {
+   "w": "yotgan",
+   "s": 4.722,
+   "e": 5.085,
+   "line": 1
+  },
+  {
+   "w": "kemalar",
+   "s": 5.085,
+   "e": 5.5,
+   "line": 1
+  },
+  {
+   "w": "ertalab",
+   "s": 5.5,
+   "e": 5.915,
+   "line": 1
+  },
+  {
+   "w": "to'lqinda",
+   "s": 5.915,
+   "e": 6.434,
+   "line": 1
+  },
+  {
+   "w": "chayqalib",
+   "s": 6.434,
+   "e": 6.952,
+   "line": 1
+  },
+  {
+   "w": "turadi.",
+   "s": 6.952,
+   "e": 7.367,
+   "line": 1
+  },
+  {
+   "w": "Sho'r",
+   "s": 7.537,
+   "e": 7.829,
+   "line": 2
+  },
+  {
+   "w": "cho'lni",
+   "s": 7.829,
+   "e": 8.217,
+   "line": 2
+  },
+  {
+   "w": "suv",
+   "s": 8.217,
+   "e": 8.412,
+   "line": 2
+  },
+  {
+   "w": "yuvib",
+   "s": 8.412,
+   "e": 8.703,
+   "line": 2
+  },
+  {
+   "w": "ketadi,",
+   "s": 8.703,
+   "e": 9.092,
+   "line": 2
+  },
+  {
+   "w": "eski",
+   "s": 9.252,
+   "e": 9.533,
+   "line": 3
+  },
+  {
+   "w": "baliq",
+   "s": 9.533,
+   "e": 9.87,
+   "line": 3
+  },
+  {
+   "w": "zavodi",
+   "s": 9.87,
+   "e": 10.263,
+   "line": 3
+  },
+  {
+   "w": "yana",
+   "s": 10.263,
+   "e": 10.544,
+   "line": 3
+  },
+  {
+   "w": "tutun",
+   "s": 10.544,
+   "e": 10.881,
+   "line": 3
+  },
+  {
+   "w": "chiqaradi,",
+   "s": 10.881,
+   "e": 11.499,
+   "line": 3
+  },
+  {
+   "w": "Toshkentdan",
+   "s": 11.623,
+   "e": 12.245,
+   "line": 4
+  },
+  {
+   "w": "poyezdlar",
+   "s": 12.245,
+   "e": 12.764,
+   "line": 4
+  },
+  {
+   "w": "plyajga",
+   "s": 12.885,
+   "e": 13.298,
+   "line": 4
+  },
+  {
+   "w": "odam",
+   "s": 13.298,
+   "e": 13.555,
+   "line": 4
+  },
+  {
+   "w": "olib",
+   "s": 13.555,
+   "e": 13.813,
+   "line": 4
+  },
+  {
+   "w": "keladi.",
+   "s": 13.813,
+   "e": 14.225,
+   "line": 4
+  },
+  {
+   "w": "Bir",
+   "s": 14.563,
+   "e": 14.785,
+   "line": 5
+  },
+  {
+   "w": "vaqtlar",
+   "s": 14.785,
+   "e": 15.229,
+   "line": 5
+  },
+  {
+   "w": "bu",
+   "s": 15.229,
+   "e": 15.395,
+   "line": 5
+  },
+  {
+   "w": "dunyodagi",
+   "s": 15.395,
+   "e": 15.95,
+   "line": 5
+  },
+  {
+   "w": "to'rtinchi",
+   "s": 15.95,
+   "e": 16.56,
+   "line": 5
+  },
+  {
+   "w": "katta",
+   "s": 16.56,
+   "e": 16.893,
+   "line": 5
+  },
+  {
+   "w": "ko'l",
+   "s": 16.893,
+   "e": 17.17,
+   "line": 5
+  },
+  {
+   "w": "edi:",
+   "s": 17.17,
+   "e": 17.447,
+   "line": 5
+  },
+  {
+   "w": "oltmish",
+   "s": 17.657,
+   "e": 17.921,
+   "line": 5
+  },
+  {
+   "w": "sakkiz",
+   "s": 17.921,
+   "e": 18.151,
+   "line": 5
+  },
+  {
+   "w": "ming",
+   "s": 18.294,
+   "e": 18.556,
+   "line": 5
+  },
+  {
+   "w": "kvadrat",
+   "s": 18.556,
+   "e": 18.974,
+   "line": 5
+  },
+  {
+   "w": "kilometr.",
+   "s": 18.974,
+   "e": 19.498,
+   "line": 5
+  },
+  {
+   "w": "Keyin",
+   "s": 19.782,
+   "e": 20.101,
+   "line": 6
+  },
+  {
+   "w": "daryolar",
+   "s": 20.101,
+   "e": 20.58,
+   "line": 6
+  },
+  {
+   "w": "suvini",
+   "s": 20.58,
+   "e": 20.952,
+   "line": 6
+  },
+  {
+   "w": "paxtaga",
+   "s": 20.952,
+   "e": 21.378,
+   "line": 6
+  },
+  {
+   "w": "burishdi,",
+   "s": 21.378,
+   "e": 21.91,
+   "line": 6
+  },
+  {
+   "w": "va",
+   "s": 22.061,
+   "e": 22.223,
+   "line": 7
+  },
+  {
+   "w": "dengiz",
+   "s": 22.223,
+   "e": 22.602,
+   "line": 7
+  },
+  {
+   "w": "yuz",
+   "s": 22.738,
+   "e": 22.961,
+   "line": 7
+  },
+  {
+   "w": "kilometrdan",
+   "s": 22.961,
+   "e": 23.628,
+   "line": 7
+  },
+  {
+   "w": "ham",
+   "s": 23.628,
+   "e": 23.85,
+   "line": 7
+  },
+  {
+   "w": "uzoqqa",
+   "s": 23.85,
+   "e": 24.239,
+   "line": 7
+  },
+  {
+   "w": "qochdi.",
+   "s": 24.239,
+   "e": 24.684,
+   "line": 7
+  },
+  {
+   "w": "Lekin",
+   "s": 24.899,
+   "e": 25.244,
+   "line": 8
+  },
+  {
+   "w": "bu",
+   "s": 25.244,
+   "e": 25.417,
+   "line": 8
+  },
+  {
+   "w": "faqat",
+   "s": 25.417,
+   "e": 25.762,
+   "line": 8
+  },
+  {
+   "w": "xayol",
+   "s": 25.762,
+   "e": 26.107,
+   "line": 8
+  },
+  {
+   "w": "emas:",
+   "s": 26.107,
+   "e": 26.453,
+   "line": 8
+  },
+  {
+   "w": "to'g'on",
+   "s": 26.635,
+   "e": 27.032,
+   "line": 8
+  },
+  {
+   "w": "qurilgach,",
+   "s": 27.032,
+   "e": 27.58,
+   "line": 8
+  },
+  {
+   "w": "Kichik",
+   "s": 27.58,
+   "e": 27.928,
+   "line": 8
+  },
+  {
+   "w": "Orolga",
+   "s": 27.928,
+   "e": 28.276,
+   "line": 8
+  },
+  {
+   "w": "suv",
+   "s": 28.276,
+   "e": 28.475,
+   "line": 8
+  },
+  {
+   "w": "ham,",
+   "s": 28.475,
+   "e": 28.723,
+   "line": 8
+  },
+  {
+   "w": "baliq",
+   "s": 28.723,
+   "e": 29.022,
+   "line": 8
+  },
+  {
+   "w": "ham",
+   "s": 29.022,
+   "e": 29.221,
+   "line": 8
+  },
+  {
+   "w": "qaytdi.",
+   "s": 29.221,
+   "e": 29.619,
+   "line": 8
+  },
+  {
+   "w": "Sen",
+   "s": 29.761,
+   "line": 9
+  },
+  {
+   "w": "Orolga",
+   "s": 30.063,
+   "line": 9
+  },
+  {
+   "w": "borib",
+   "s": 30.452,
+   "line": 9
+  },
+  {
+   "w": "suzgan",
+   "s": 30.785,
+   "line": 9
+  },
+  {
+   "w": "bo'larmiding?",
+   "s": 31.174,
+   "line": 9
+  }
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "s": 0.142,
+   "e": 3.164,
+   "text": "Agar Orol dengizi bir kechada qaytib kelsa..."
+  },
+  {
+   "i": 1,
+   "s": 3.477,
+   "e": 7.367,
+   "text": "Mo'ynoqda qumda zanglab yotgan kemalar ertalab to'lqinda chayqalib turadi."
+  },
+  {
+   "i": 2,
+   "s": 7.537,
+   "e": 9.092,
+   "text": "Sho'r cho'lni suv yuvib ketadi,"
+  },
+  {
+   "i": 3,
+   "s": 9.252,
+   "e": 11.499,
+   "text": "eski baliq zavodi yana tutun chiqaradi,"
+  },
+  {
+   "i": 4,
+   "s": 11.623,
+   "e": 14.225,
+   "text": "Toshkentdan poyezdlar plyajga odam olib keladi."
+  },
+  {
+   "i": 5,
+   "s": 14.563,
+   "e": 19.498,
+   "text": "Bir vaqtlar bu dunyodagi to'rtinchi katta ko'l edi: oltmish sakkiz ming kvadrat kilometr."
+  },
+  {
+   "i": 6,
+   "s": 19.782,
+   "e": 21.91,
+   "text": "Keyin daryolar suvini paxtaga burishdi,"
+  },
+  {
+   "i": 7,
+   "s": 22.061,
+   "e": 24.684,
+   "text": "va dengiz yuz kilometrdan ham uzoqqa qochdi."
+  },
+  {
+   "i": 8,
+   "s": 24.899,
+   "e": 29.619,
+   "text": "Lekin bu faqat xayol emas: to'g'on qurilgach, Kichik Orolga suv ham, baliq ham qaytdi."
+  },
+  {
+   "i": 9,
+   "s": 29.761,
+   "e": 35.67,
+   "text": "Sen Orolga borib suzgan bo'larmiding?"
+  }
+ ],
+ "total": 32.4
+}
